@@ -8,7 +8,7 @@ This repository contains my daily learning, coding practice, exercises, and proj
 
 | Technology    | Duration | Status      |
 | ------------- | -------- | ----------- |
-| 🌐 HTML       | 10 Days  | 🔄 Upcoming |
+| 🌐 HTML       | 10 Days  | 🔄 Ongoing |
 | 🎨 CSS        | 15 Days  | ⏳ Upcoming |
 | ⚡ JavaScript | 25 Days  | ⏳ Upcoming |
 
