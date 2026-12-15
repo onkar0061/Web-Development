@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+</head>
+
+<body>
+    <h1>Student Registration Form</h1>
+    <form>
+        <!-- Input -->
+
+        <label>Name:</label>
+        <input type="text" name="student_name" placeholder="Enter your name" required />
+        <br /><br />
+
+        <label>Email:</label>
+        <input type="email" name="student_email" required placeholder="Enter your email " required />
+        <br /><br />
+
+        <label>Phone:</label>
+        <input type="tel " name="student_phone" required placeholder="Enter your phone number " required />
+        <br /><br />
+
+        <!-- Radio Button -->
+        <label>Gender:</label>
+        <br />
+        <input type="radio" name="gender " value="male " required />
+        <label>Male</label>
+        <br />
+        <input type="radio" name="gender " value="female " required />
+        <label>Female</label>
+        <br />
+
+        <input type="radio" name="gender " value="other " required />
+        <label>Other</label>
+        <br />
+        <br />
+
+        <!-- Select and Option -->
+
+        <label>Select Course: </label>
+        <br />
+        <select name="course" required>
+        <option value="">Select your course</option>
+        <option value="Python">Python</option>
+        <option value="Java">Java</option>
+        <option value="SQL">SQL</option>
+        <option value="JavaScript ">JavaScript</option>
+        </select>
+        <br /><br />
+
+        <!-- Checkbox -->
+
+        <label>Hobbies:</label>
+        <br />
+        <input type="checkbox" name="hobby " value="Coding " />
+        <label>Coding</label>
+        <br />
+        <input type="checkbox" name="hobby " value="gaming " />
+        <label>Gaming</label>
+        <br />
+        <input type="checkbox" name="hobby " value="reading " />
+        <label>Reading</label>
+        <br /><br />
+
+        <!-- Text Area -->
+
+        <label>About yourself:</label>
+        <textarea name="about " cols="30 " rows="4 " placeholder="Enter about yourself. "></textarea>
+        <br /><br />
+
+        <!-- Button -->
+        <button type="submit ">Register</button>
+        <button type="reset ">Reset</button>
+    </form>
+</body>
+
+</html>
