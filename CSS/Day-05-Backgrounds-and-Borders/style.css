@@ -1,0 +1,33 @@
+body{
+
+    background-image: url(/Images/Nature.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center;
+    min-height: 100vh;
+    background-color: lightyellow;
+    font-family: Arial, sans-serif;
+
+}
+.card {
+    border: 2px solid blue;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 2px 4px 10px grey;
+    padding: 20px;
+    width: 250px;
+
+}
+.container{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 50px;
+}
+.card p {
+    color: #555555;
+}
+
+.card h2 {
+    color: #2563eb;
+}
