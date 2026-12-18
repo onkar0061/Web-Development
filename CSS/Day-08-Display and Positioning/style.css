@@ -1,0 +1,91 @@
+.block-box{
+    display: block;
+    width: 200px;
+    height: 60px;
+    background-color: lightblue;
+    margin: 10px;
+}
+
+.inline-box{
+    display: inline;
+    background-color: lightgreen;
+    margin: 10px;
+
+}
+.inline-block-box{
+    display: inline-block;
+    width: 120px;
+    height: 80px;
+    background-color: violet;
+    margin: 10px;
+}
+
+.position-Static-box{
+    position: static;
+    width: 200px;
+    height: 60px;
+    background-color: slateblue;
+    margin: 10px;
+}
+
+.position-relative-box{
+    position: relative;
+    width: 200px;
+    height: 60px;
+    background-color: chocolate;
+    margin: 15px;
+}
+#move-box{
+    position: relative;
+    background-color: blueviolet;
+    top: 20px;
+    left: 20px;
+}
+
+.parent-box{
+    position: relative;
+    width: 300px;
+    height: 200px;
+    background-color: lightblue;
+}
+.child-box{
+    background-color: hotpink;
+    width: 100px;
+    height: 60px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+}
+
+.fixed-box{
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    width: 200px;
+    height: 60px;
+    background-color: indianred;
+    text-align: center;
+    padding: 5px;
+    z-index: 200;
+}
+
+.sticky-box{
+    position: sticky;
+    top: 0;
+    background-color: tomato;
+    padding: 15px;
+    color: white;
+    z-index: 100;
+    text-align: center;
+}
+
+.badge{
+    display: inline-block;
+    background-color: green;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    vertical-align: middle;
+}
