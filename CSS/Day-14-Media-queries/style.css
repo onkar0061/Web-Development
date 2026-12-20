@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #C76D7E;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card{
+    background-color: #E85D75;
+    color: white;
+    padding: 60px;
+    width: 30%;
+    font-size: 25px;
+    border-radius: 10px;
+    box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Mobile */
+@media (max-width: 767px){
+    .container{
+        flex-direction: column;
+    }
+    .card{
+        width: 100%;
+    }
+}
+
+/* Tablet */
+
+@media (min-width: 768px) and (max-width:1023px){
+    .container{
+        flex-wrap: wrap;
+
+    }
+
+    .card{
+        width: 45%;
+    }
+}
+
+/* Desktop */
+
+@media (min-width:1024px){
+    .container{
+        flex-direction: row;
+
+    }
+    .card{
+        width: 23%;
+    }
+}
